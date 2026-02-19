@@ -9,5 +9,9 @@ package InventoryTracker;
  * @author CHAHA
  */
 public class InventoryTracker {
-    
+
+    // First Change: Add this method
+    public void checkStockLevel() {
+        System.out.println("Checking stock levels...");
+    }
 }
